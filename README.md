@@ -2,7 +2,7 @@
 
 so a working and best image logger threre is
 join up 
-https://discord.com/invite/uQ4VyxVvZ5
+https://discord.gg/kTXGDrgYmZ
 
 for roblox beaming 
-https://discord.com/invite/HnEnhcMxqt
+https://discord.gg/kTXGDrgYmZ
